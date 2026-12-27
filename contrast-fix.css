@@ -1,0 +1,60 @@
+/* Contrast fix 2026-12-26: darker gradient stops in light (white original kept),
+   solid dark surfaces only when data-theme=dark is forced. Firebase/auth untouched. */
+.btn-primary{background:linear-gradient(120deg,#0a7d6b,#075e52 55%,#065a8f 130%)!important;color:#fff!important}
+.stat-mint{background:linear-gradient(140deg,#0a7d6b,#075e52 68%,#065a8f 135%)!important}
+.stat-sky{background:linear-gradient(140deg,#0877c9,#065a8f 72%,#5b3ea8 140%)!important}
+.stat-amber{background:linear-gradient(140deg,#b45309,#9a3412 78%,#991b1b 140%)!important}
+.stat-violet{background:linear-gradient(140deg,#7c3aed,#6d28d9 70%,#be185d 145%)!important}
+.stat-card span{color:#fff!important}
+.step:nth-child(1) .step-num{background:linear-gradient(140deg,#0a7d6b,#075e52)!important}
+.step:nth-child(2) .step-num{background:linear-gradient(140deg,#0877c9,#065a8f)!important}
+.step:nth-child(3) .step-num{background:linear-gradient(140deg,#7c3aed,#6d28d9)!important}
+.step-num{color:#fff!important}
+.showcase-welltone .showcase-kicker{color:#065a8f!important}
+.showcase-reel .showcase-kicker{color:#9a3412!important}
+.limit-band strong{color:#92400e!important}
+html[data-theme="dark"] body{background:#071512!important;color:#eef6f3!important}
+html[data-theme="dark"] header.topbar{background:#0e2420!important;color:#eef6f3!important;border-color:#2a4a44!important}
+html[data-theme="dark"] header.topbar a,html[data-theme="dark"] header.topbar .brand{color:#eef6f3!important}
+html[data-theme="dark"] header .menu-btn{background:#123a33!important;border-color:#35705f!important;color:#eef6f3!important}
+html[data-theme="dark"] header .menu-btn-line{background:#eef6f3!important}
+html[data-theme="dark"] .hero{background:#0a1f1a!important;color:#eef6f3!important}
+html[data-theme="dark"] .hero h1{color:#f2faf7!important}
+html[data-theme="dark"] .hero-copy>p,html[data-theme="dark"] .hero .lede,html[data-theme="dark"] .hero-note{color:#c4ddd4!important}
+html[data-theme="dark"] .hero-pill{color:#eef6f3!important;background:#123a33!important}
+html[data-theme="dark"] .hero-secondary a{color:#7fe7c4!important}
+html[data-theme="dark"] .google-hint{color:#c4ddd4!important}
+html[data-theme="dark"] .water-slip,html[data-theme="dark"] .hero-proof li,
+html[data-theme="dark"] .showcase-card,html[data-theme="dark"] .showcase-note,
+html[data-theme="dark"] .persona-slip,html[data-theme="dark"] .step,
+html[data-theme="dark"] .board-slip,html[data-theme="dark"] .failure-slip,
+html[data-theme="dark"] .limit-band,html[data-theme="dark"] .super-card,
+html[data-theme="dark"] .benchmark,html[data-theme="dark"] .anchor-panel,
+html[data-theme="dark"] .lab-paper,html[data-theme="dark"] .calibration-spec,
+html[data-theme="dark"] .mobile-menu,html[data-theme="dark"] footer.footer{
+  background:#0e2420!important;background-image:none!important;color:#eef6f3!important;border-color:#2a4a44!important}
+html[data-theme="dark"] .mobile-menu a{color:#eef6f3!important}
+html[data-theme="dark"] .showcase-kicker,html[data-theme="dark"] .eyebrow{color:#7fe7c4!important}
+html[data-theme="dark"] .limit-band strong{color:#f5b04c!important}
+html[data-theme="dark"] .limit-band span{color:#f7d9a8!important}
+html[data-theme="dark"] .warning-board li b{background:#0a7d6b!important;color:#fff!important}
+html[data-theme="dark"] a.skip{background:#0e2420!important;color:#fff!important}
+html[data-theme="dark"] .notes-hint,html[data-theme="dark"] figcaption,
+html[data-theme="dark"] .mobile-menu-note{color:#c4ddd4!important}
+html[data-theme="dark"] section{background:#0a1f1a!important;background-image:none!important}
+html[data-theme="dark"] .cycle-card,html[data-theme="dark"] .super-card{background:#0e2420!important;background-image:none!important;color:#eef6f3!important}
+html[data-theme="dark"] .water-slip span{background:#123a33!important;color:#eef6f3!important;border-color:#35705f!important}
+html[data-theme="dark"] .hero-pill,html[data-theme="dark"] .hero-pill span{color:#eef6f3!important}
+html[data-theme="dark"] .super-card p[id$="-out"],html[data-theme="dark"] pre{background:#071512!important;color:#eef6f3!important}
+html[data-theme="dark"] #benchmark h2{color:#f2faf7!important}
+html[data-theme="dark"] .benchmark-label,html[data-theme="dark"] .benchmark-method,
+html[data-theme="dark"] .benchmark-method strong{color:#c4ddd4!important}
+html[data-theme="dark"] .benchmark-cards article{background:#0e2420!important;color:#c4ddd4!important}
+html[data-theme="dark"] .benchmark-cards article span{color:#c4ddd4!important}
+html[data-theme="dark"] #screening-ranges h2,html[data-theme="dark"] #screening-ranges h3,
+html[data-theme="dark"] #screening-ranges strong,html[data-theme="dark"] #proof-of-functionality h2,
+html[data-theme="dark"] .benchmark-cards article strong{color:#f2faf7!important}
+html[data-theme="dark"] #screening-ranges p,html[data-theme="dark"] #screening-ranges li,
+html[data-theme="dark"] #proof-of-functionality p{color:#c4ddd4!important}
+html[data-theme="dark"] .range-card{background:#0e2420!important;background-image:none!important;color:#eef6f3!important}
+html[data-theme="dark"] .range-value small{color:#c4ddd4!important}

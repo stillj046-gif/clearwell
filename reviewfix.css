@@ -1,0 +1,138 @@
+/* Arena review fixes, 24 Dec 2026. Additive only, inside the locked
+   white original design: same mint, teal and amber palette, same radii. */
+
+.screening-disclaimer {
+  display: flex; gap: 12px; align-items: flex-start;
+  background: #fffbeb; border: 1.5px solid #f0d48a; border-left: 6px solid #e08a00;
+  border-radius: 16px; padding: 14px 16px; margin: 18px 0 4px;
+  color: #5c4303; max-width: 640px;
+  transition: box-shadow .18s ease, transform .18s ease;
+}
+.screening-disclaimer { text-align: left; }
+.screening-disclaimer p { margin: 0; text-align: left; font-size: .98rem; line-height: 1.45; }
+.screening-disclaimer strong { color: #7a5200; }
+.screening-disclaimer-icon {
+  flex: none; width: 36px; height: 36px; border-radius: 11px;
+  display: inline-flex; align-items: center; justify-content: center;
+  background: #ffffff; border: 1px solid #f0d48a; color: #b56a00;
+}
+.screening-disclaimer-icon .icon { width: 20px; height: 20px; }
+.result-root-disclaimer { margin: 0 0 16px; max-width: none; }
+
+.scan-guidance, .manual-fallback, .history-panel {
+  background: #ffffff; border: 1px solid #cdeadd; border-radius: 20px;
+  padding: 20px; margin-top: 28px; box-shadow: 0 8px 24px rgba(7, 51, 43, .06);
+  transition: box-shadow .18s ease, transform .18s ease;
+}
+.guidance-list { margin: 0; padding-left: 22px; display: grid; gap: 12px; color: #33524b; }
+.guidance-list strong { color: #07332b; }
+.guidance-note { color: #5a7268; font-size: .92rem; margin: 14px 0 0; }
+.manual-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px; }
+@media (max-width: 420px) { .manual-grid { grid-template-columns: 1fr; } }
+.manual-error { color: #b42318; font-weight: 700; min-height: 1.4em; margin: 10px 0 0; }
+.manual-error:empty { min-height: 0; margin: 0; }
+
+.interval-card {
+  background: #eefaf5; border: 1px solid #cdeadd; border-radius: 20px;
+  padding: 20px 22px; margin-bottom: 16px;
+  transition: box-shadow .18s ease, transform .18s ease;
+}
+.interval-card h2 { font-size: 1.15rem; margin: 0 0 8px; color: #07332b; }
+.interval-card p { color: #33524b; margin: 0 0 10px; }
+.interval-rows { display: grid; gap: 10px; margin-top: 12px; }
+.interval-row {
+  display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline;
+  background: #ffffff; border: 1px solid #cdeadd; border-radius: 14px; padding: 12px 14px;
+}
+.interval-row strong { color: #07332b; }
+.interval-row .interval-range { font-weight: 850; font-size: 1.08rem; color: #0877c9; }
+.interval-row small { color: #5a7268; }
+
+.history-list-empty { color: #5a7268; margin: 0 0 12px; }
+.history-item {
+  display: flex; gap: 12px; align-items: flex-start; background: #fbfdfc;
+  border: 1px solid #cdeadd; border-radius: 16px; padding: 14px 16px; margin-bottom: 10px;
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.history-item .dot { margin-top: 6px; }
+.history-item-body { flex: 1; min-width: 0; }
+.history-item strong { display: block; color: #07332b; }
+.history-item small { color: #5a7268; display: block; overflow-wrap: anywhere; }
+.history-view-btn { flex: none; min-height: 44px; }
+.history-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.history-actions .btn { min-height: 48px; }
+.history-status { color: #0a7d6b; font-weight: 700; min-height: 1.4em; margin: 10px 0 0; }
+.history-status:empty { min-height: 0; margin: 0; }
+
+@media (hover: hover) {
+  .scan-guidance:hover, .manual-fallback:hover, .history-panel:hover,
+  .interval-card:hover, .history-item:hover {
+    transform: translateY(-2px); box-shadow: 0 14px 30px rgba(7, 51, 43, .10);
+  }
+}
+.scan-guidance:focus-within, .manual-fallback:focus-within, .history-panel:focus-within {
+  border-color: #9fd8c3;
+}
+#manual-form input:focus-visible, .history-actions .btn:focus-visible,
+.history-view-btn:focus-visible {
+  outline: 3px solid #bfe9dc; outline-offset: 2px;
+}
+
+/* Motion polish stays optional: reduced motion removes every new
+   transition and transform, and no new animation runs at all. */
+@media (prefers-reduced-motion: reduce) {
+  .screening-disclaimer, .scan-guidance, .manual-fallback, .history-panel,
+  .interval-card, .history-item { transition: none; }
+  .scan-guidance:hover, .manual-fallback:hover, .history-panel:hover,
+  .interval-card:hover, .history-item:hover { transform: none; }
+  html { scroll-behavior: auto; }
+}
+
+.scan-guidance, .manual-fallback, .history-panel, .interval-card { scroll-margin-top: 96px; }
+
+/* Review fix 2, 25 Dec 2026: screening reference ranges with units,
+   capture checklist before the scan frame, disclaimer above result.
+   Additive only, inside the locked white original design. */
+.range-panel, .capture-checklist {
+  background: #ffffff; border: 1px solid #cdeadd; border-radius: 20px;
+  padding: 22px; margin: 28px 0; box-shadow: 0 8px 24px rgba(7, 51, 43, .06);
+  color: #17332d; text-align: left;
+}
+.range-panel h2, .capture-checklist h2 { color: #07332b; margin: 4px 0 8px; }
+.range-panel-head p, .capture-checklist .side-note { color: #33524b; line-height: 1.5; }
+.range-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+@media (max-width: 640px) { .range-grid { grid-template-columns: 1fr; } }
+.range-card {
+  background: #fbfdfc; border: 1px solid #cdeadd; border-radius: 16px;
+  padding: 16px; color: #33524b; line-height: 1.5;
+}
+.range-card h3 { color: #07332b; margin: 0 0 6px; }
+.range-card p { margin: 0 0 10px; }
+.range-value { font-size: 1.7rem; font-weight: 850; color: #07332b; }
+.range-value small { font-size: .95rem; font-weight: 700; color: #5a7268; }
+.range-scale {
+  position: relative; height: 14px; border-radius: 999px; margin: 4px 0 6px;
+  border: 1px solid rgba(7, 51, 43, .18);
+}
+.range-scale-ph { background: linear-gradient(90deg, #e46628, #e8b234, #c4c642, #80ba5c, #40a670, #2c948c, #3072a6, #4258aa); }
+.range-scale-cl { background: linear-gradient(90deg, #f2f0e0, #eadeac, #e8c670, #e0a644, #d48232, #c65e2a, #aa3e2e); }
+.range-band {
+  position: absolute; top: -4px; bottom: -4px; border: 2.5px solid #07332b;
+  border-radius: 8px; background: rgba(255, 255, 255, .22); box-sizing: border-box;
+}
+.range-band-ph { left: 37.5%; width: 50%; }
+.range-band-cl { left: 2%; width: 13%; min-width: 26px; }
+.lab-roadmap { border-top: 1px solid #cdeadd; padding-top: 14px; }
+.lab-roadmap h3 { color: #07332b; margin: 0 0 10px; }
+.capture-checklist { margin: 18px 0 22px; }
+.capture-checklist .guidance-list { margin-top: 12px; }
+.range-line { color: #33524b; margin: 6px 0; line-height: 1.45; }
+.range-line strong { color: #07332b; }
+.scale-ticks {
+  display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  color: #5a7268; font-size: .82rem; font-weight: 650; margin: 6px 0 0;
+}
+.reading-card .scale-ticks { margin-top: 8px; }
+@media (prefers-reduced-motion: reduce) {
+  .range-panel, .capture-checklist, .range-card { transition: none; }
+}
